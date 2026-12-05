@@ -1,0 +1,28 @@
+:root { --navy: #14213d; --blue: #2563eb; --page: #f3f6fb; }
+body { background: var(--page); color: #1f2937; font-family: Tahoma, Arial, sans-serif; }
+.hero { color: #fff; background: radial-gradient(circle at 12% 20%, #ffffff20, transparent 25%), linear-gradient(120deg, #14213d, #1d4ed8); }
+.hero-mark { display:grid; place-items:center; width:78px; height:78px; border:1px solid #ffffff55; border-radius:22px; background:#ffffff1c; font-size:38px; }
+.panel, .mercy-card { border:1px solid #e5eaf2; border-radius:16px; }
+.section-tag { color:var(--blue); font-size:.8rem; font-weight:800; }
+.form-label { font-weight:700; color:#475569; }
+.form-control { min-height:46px; }
+.form-control:focus { border-color:#93c5fd; box-shadow:0 0 0 .2rem #2563eb20; }
+.form-hint { color:#64748b; font-size:.88rem; }
+.stats-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.stat-card { display:flex; flex-direction:column; gap:.25rem; padding:1.15rem 1.35rem; border:1px solid #e5eaf2; border-radius:16px; background:#fff; box-shadow:0 .25rem .75rem #14213d0a; }
+.stat-card span { color:#64748b; font-size:.9rem; }
+.stat-card strong { color:var(--navy); font-size:1.75rem; line-height:1.2; }
+.stat-card small { color:#94a3b8; }
+.list-tools { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; }
+.list-tools .form-control { width:min(240px,70vw); }
+.empty-cell { padding:2rem !important; color:#64748b !important; }
+.report-box { min-height:86px; padding:1rem; border:1px dashed #cbd5e1; border-radius:12px; background:#f8fafc; }
+.report-box ul { margin-bottom:.75rem; }
+.mercy-card { background:linear-gradient(135deg,#fff 55%,#fffbeb); }
+.row-actions { white-space:nowrap; }
+.row-actions .btn { margin:.1rem; }
+.student-name { min-width:130px; }
+button { transition:transform .15s ease, box-shadow .15s ease; }
+button:hover { transform:translateY(-1px); }
+@media (max-width:767px) { .stats-grid { gap:.55rem; } .stat-card { padding:.85rem; } .stat-card strong { font-size:1.35rem; } .list-tools { width:100%; } .list-tools .form-control { flex:1; } }
+@media (max-width:575px) { .hero-mark { width:58px;height:58px;font-size:28px; } .stats-grid { grid-template-columns:1fr; } .stat-card { display:grid; grid-template-columns:1fr auto; align-items:center; } .stat-card small { grid-column:1; } .stat-card strong { grid-column:2; grid-row:1 / span 2; } }
